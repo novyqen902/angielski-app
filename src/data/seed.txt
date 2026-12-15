@@ -1,229 +1,239 @@
-# Seed vocabulary: english ; polish ; category
-house ; dom ; dom
-kitchen ; kuchnia ; dom
-bedroom ; sypialnia ; dom
-bathroom ; łazienka ; dom
-living room ; salon / pokój dzienny ; dom
-ceiling ; sufit ; dom
-floor ; podłoga / piętro ; dom
-staircase ; klatka schodowa / schody ; dom
-wardrobe ; szafa ; dom
-drawer ; szuflada ; dom
-shelf ; półka ; dom
-armchair ; fotel ; dom
-pillow ; poduszka ; dom
-blanket ; koc ; dom
-mirror ; lustro ; dom
-sink ; zlew / umywalka ; dom
-fridge ; lodówka ; dom
-to do the washing-up ; zmywać naczynia ; dom
-to tidy up ; sprzątać ; dom
-rent ; czynsz ; dom
-neighbour (BrE) / neighbor (AmE) ; sąsiad ; dom
-landlord ; właściciel mieszkania ; dom
-flat (BrE) / apartment (AmE) ; mieszkanie ; dom
-motorway (BrE) / highway (AmE) ; autostrada ; podróże
-journey ; podróż ; podróże
-luggage ; bagaż ; podróże
-departure ; odjazd / odlot ; podróże
-arrival ; przyjazd / przylot ; podróże
-boarding pass ; karta pokładowa ; podróże
-customs ; urząd celny / odprawa celna ; podróże
-platform ; peron ; podróże
-ticket office ; kasa biletowa ; podróże
-return ticket ; bilet powrotny ; podróże
-delay ; opóźnienie ; podróże
-to book ; rezerwować ; podróże
-to check in ; zameldować się / odprawić się ; podróże
-sightseeing ; zwiedzanie ; podróże
-crossroads ; skrzyżowanie ; podróże
-traffic jam ; korek uliczny ; podróże
-petrol station (BrE) / gas station (AmE) ; stacja benzynowa ; podróże
-passenger ; pasażer ; podróże
-abroad ; za granicą / za granicę ; podróże
-suitcase ; walizka ; podróże
-job interview ; rozmowa kwalifikacyjna ; praca
-salary ; pensja / wynagrodzenie ; praca
-employee ; pracownik ; praca
-employer ; pracodawca ; praca
-deadline ; termin / ostateczny termin ; praca
-meeting ; spotkanie / zebranie ; praca
-to apply for ; ubiegać się o ; praca
-to be in charge of ; być odpowiedzialnym za ; praca
-promotion ; awans / promocja ; praca
-colleague ; kolega z pracy / współpracownik ; praca
-to resign ; rezygnować / złożyć wypowiedzenie ; praca
-to fire ; zwolnić ; praca
-skill ; umiejętność ; praca
-experience ; doświadczenie ; praca
-part-time ; w niepełnym wymiarze godzin ; praca
-retirement ; emerytura ; praca
-to dispatch/despatch ; wysyłać / wysłać ; praca
-invoice ; faktura ; praca
-staff ; personel ; praca
-bread ; chleb ; jedzenie
-butter ; masło ; jedzenie
-cheese ; ser ; jedzenie
-flour ; mąka ; jedzenie
-garlic ; czosnek ; jedzenie
-onion ; cebula ; jedzenie
-cabbage ; kapusta ; jedzenie
-mushroom ; grzyb / pieczarka ; jedzenie
-strawberry ; truskawka ; jedzenie
-cherry ; wiśnia / czereśnia ; jedzenie
-pear ; gruszka ; jedzenie
-beef ; wołowina ; jedzenie
-pork ; wieprzowina ; jedzenie
-chicken ; kurczak ; jedzenie
-salt ; sól ; jedzenie
-pepper ; pieprz / papryka ; jedzenie
-to boil ; gotować / zagotować ; jedzenie
-to fry ; smażyć ; jedzenie
-to bake ; piec ; jedzenie
-recipe ; przepis ; jedzenie
-meal ; posiłek ; jedzenie
-dessert ; deser ; jedzenie
-tasty ; smaczny ; jedzenie
-spicy ; ostry / pikantny ; jedzenie
-to run out of ; skończyć się (zapas) ; czasowniki frazowe
-to give up ; poddać się / rzucić (nałóg) ; czasowniki frazowe
-to look forward to ; nie móc się doczekać ; czasowniki frazowe
-to come up with ; wymyślić ; czasowniki frazowe
-to put off ; odkładać na później ; czasowniki frazowe
-to get on with ; dogadywać się z ; czasowniki frazowe
-to look after ; opiekować się ; czasowniki frazowe
-to turn down ; odrzucić / ściszyć ; czasowniki frazowe
-to find out ; dowiedzieć się ; czasowniki frazowe
-to set up ; założyć / zorganizować ; czasowniki frazowe
-to carry on ; kontynuować ; czasowniki frazowe
-to break down ; zepsuć się / załamać się ; czasowniki frazowe
-to pick up ; podnieść / odebrać ; czasowniki frazowe
-to show off ; popisywać się ; czasowniki frazowe
-to take off ; startować (samolot) / zdjąć ; czasowniki frazowe
-to work out ; ćwiczyć / rozwiązać ; czasowniki frazowe
-to make up ; zmyślić / pogodzić się ; czasowniki frazowe
-to get rid of ; pozbyć się ; czasowniki frazowe
-to keep up with ; nadążać za ; czasowniki frazowe
-to call off ; odwołać ; czasowniki frazowe
-to borrow ; pożyczać (od kogoś) ; czasowniki
-to lend ; pożyczać (komuś) ; czasowniki
-to earn ; zarabiać ; czasowniki
-to spend ; wydawać / spędzać ; czasowniki
-to remember ; pamiętać ; czasowniki
-to forget ; zapominać ; czasowniki
-to choose ; wybierać ; czasowniki
-to explain ; wyjaśniać ; czasowniki
-to improve ; poprawiać / ulepszać ; czasowniki
-to increase ; zwiększać / wzrastać ; czasowniki
-to decrease ; zmniejszać / maleć ; czasowniki
-to avoid ; unikać ; czasowniki
-to complain ; narzekać / składać reklamację ; czasowniki
-to suggest ; sugerować / proponować ; czasowniki
-to achieve ; osiągać ; czasowniki
-to allow ; pozwalać ; czasowniki
-to apologise (BrE) / apologize (AmE) ; przepraszać ; czasowniki
-to arrange ; organizować / układać ; czasowniki
-to behave ; zachowywać się ; czasowniki
-to compare ; porównywać ; czasowniki
-to deserve ; zasługiwać ; czasowniki
-to encourage ; zachęcać ; czasowniki
-to persuade ; przekonywać / namawiać ; czasowniki
-to rely on ; polegać na ; czasowniki
-to threaten ; grozić ; czasowniki
-to wonder ; zastanawiać się ; czasowniki
-reliable ; niezawodny / godny zaufania ; przymiotniki
-lazy ; leniwy ; przymiotniki
-brave ; odważny ; przymiotniki
-shy ; nieśmiały ; przymiotniki
-generous ; hojny ; przymiotniki
-stubborn ; uparty ; przymiotniki
-confident ; pewny siebie ; przymiotniki
-cheap ; tani ; przymiotniki
-expensive ; drogi (kosztowny) ; przymiotniki
-narrow ; wąski ; przymiotniki
-wide ; szeroki ; przymiotniki
-deep ; głęboki ; przymiotniki
-shallow ; płytki ; przymiotniki
-loud ; głośny ; przymiotniki
-quiet ; cichy ; przymiotniki
-dangerous ; niebezpieczny ; przymiotniki
-necessary ; konieczny / niezbędny ; przymiotniki
-obvious ; oczywisty ; przymiotniki
-rough ; szorstki / przybliżony ; przymiotniki
-smooth ; gładki ; przymiotniki
-sore throat ; ból gardła ; zdrowie
-headache ; ból głowy ; zdrowie
-fever ; gorączka ; zdrowie
-cough ; kaszel ; zdrowie
-injury ; uraz / kontuzja ; zdrowie
-prescription ; recepta ; zdrowie
-to recover ; wyzdrowieć / odzyskać ; zdrowie
-pharmacy (AmE) / chemist's (BrE) ; apteka ; zdrowie
-appointment ; wizyta / umówione spotkanie ; zdrowie
-painkiller ; środek przeciwbólowy ; zdrowie
-bruise ; siniak ; zdrowie
-to sneeze ; kichać ; zdrowie
-healthy ; zdrowy ; zdrowie
-blood ; krew ; zdrowie
-bone ; kość ; zdrowie
-password ; hasło ; technologia
-keyboard ; klawiatura ; technologia
-screen ; ekran ; technologia
-to download ; pobierać / ściągać ; technologia
-to upload ; przesyłać / wgrywać ; technologia
-to save ; zapisywać / oszczędzać / ratować ; technologia
-device ; urządzenie ; technologia
-battery ; bateria / akumulator ; technologia
-charger ; ładowarka ; technologia
-software ; oprogramowanie ; technologia
-update ; aktualizacja ; technologia
-to delete ; usuwać ; technologia
-attachment ; załącznik ; technologia
-to log in ; zalogować się ; technologia
-wireless ; bezprzewodowy ; technologia
-anger ; złość / gniew ; uczucia
-fear ; strach ; uczucia
-jealous ; zazdrosny ; uczucia
-proud ; dumny ; uczucia
-grateful ; wdzięczny ; uczucia
-disappointed ; rozczarowany ; uczucia
-embarrassed ; zawstydzony / zakłopotany ; uczucia
-relieved ; odczuwający ulgę ; uczucia
-lonely ; samotny ; uczucia
-anxious ; niespokojny / zaniepokojony ; uczucia
-excited ; podekscytowany ; uczucia
-bored ; znudzony ; uczucia
-furious ; wściekły ; uczucia
-to miss ; tęsknić / przegapić / chybić ; uczucia
-tree ; drzewo ; natura
-leaf ; liść ; natura
-river ; rzeka ; natura
-lake ; jezioro ; natura
-mountain ; góra ; natura
-forest ; las ; natura
-field ; pole ; natura
-coast ; wybrzeże ; natura
-weather ; pogoda ; natura
-rainbow ; tęcza ; natura
-lightning ; błyskawica ; natura
-thunder ; grzmot ; natura
-drought ; susza ; natura
-flood ; powódź ; natura
-squirrel ; wiewiórka ; natura
-tortoise ; żółw (lądowy) ; natura
-owl ; sowa ; natura
-bee ; pszczoła ; natura
-hobby ; hobby ; czas wolny
-board game ; gra planszowa ; czas wolny
-to go hiking ; chodzić na wędrówki ; czas wolny
-to knit ; robić na drutach ; czas wolny
-gardening ; ogrodnictwo / prace w ogrodzie ; czas wolny
-audience ; publiczność ; czas wolny
-exhibition ; wystawa ; czas wolny
-performance ; występ / wydajność ; czas wolny
-to fish ; łowić ryby ; czas wolny
-cinema (BrE) / movie theater (AmE) ; kino ; czas wolny
-novel ; powieść ; czas wolny
-to paint ; malować ; czas wolny
-league ; liga ; czas wolny
-referee ; sędzia (sportowy) ; czas wolny
+to maintain privacy ; zachować prywatność ; technika
+downtime ; czas przestoju ; technika
+CCTV (closed circuit television) ; telewizja przemysłowa / monitoring wizyjny ; technika
+odourless ; bezwonny ; technika
+to pose a threat ; stanowić zagrożenie ; technika
+to keep tabs on sth ; mieć coś na oku ; technika
+node ; węzeł ; technika
+edge computing ; przetwarzanie brzegowe ; technika
+ambient light ; światło otoczenia ; technika
+humidity ; wilgotność ; technika
+precipitation ; opady atmosferyczne ; technika
+carbon monoxide ; tlenek węgla ; technika
+sulphur dioxide ; dwutlenek siarki ; technika
+high resolution (HD) ; wysoka rozdzielczość ; technika
+pedestrian ; pieszy ; technika
+ground-breaking ; przełomowy / nowatorski ; technika
+post ; słup ; technika
+mast ; maszt ; technika
+to grab data ; przechwycić dane / uzyskać dane ; technika
+exposure to sth ; wystawienie na działanie czegoś / narażenie na coś ; technika
+excessive ; nadmierny ; technika
+measurement ; pomiar ; technika
+application ; zastosowanie ; technika
+latency ; opóźnienie / czas oczekiwania ; technika
+bandwidth ; przepustowość łącza ; technika
+resilience ; odporność ; technika
+actuator ; siłownik ; technika
+lens ; obiektyw ; technika
+relatively inexpensive ; stosunkowo niedrogi ; technika
+to embed in sth ; osadzić w czymś / wbudować w coś ; technika
+to gather data ; gromadzić dane ; technika
+equipped with sth ; wyposażony w coś ; technika
+to capture an image ; przechwycić obraz / zrobić zdjęcie ; technika
+to pan a camera ; przesuwać kamerę w poziomie ; technika
+to tilt ; przechylać kamerę w pionie / przechylać ; technika
+to extract patterns ; wyodrębniać wzorce / rozpoznawać wzorce ; technika
+instantly ; natychmiast ; technika
+transmission capacity ; przepustowość transmisji / zdolność transmisji ; technika
+at full capacity ; na pełnych obrotach ; technika
+motion ; ruch ; technika
+fault ; wada / usterka ; technika
+fossil fuel ; paliwo kopalne ; technika
+supply ; podaż ; technika
+demand ; popyt ; technika
+power grid ; sieć energetyczna ; technika
+BSc (bachelor of science) ; licencjat nauk ścisłych ; studia
+BEng (bachelor of engineering) ; licencjat inżynierski / stopień techniczny zbliżony do inżyniera ; studia
+MSc (master of science) ; magister nauk ścisłych ; studia
+PhD (doctor of philosophy) ; doktor ; studia
+to be fitted with sth ; być wyposażonym w coś ; technika
+via the internet ; przez internet ; technika
+exponential increase ; wzrost wykładniczy / gwałtowny wzrost ; technika
+computational power ; moc obliczeniowa ; technika
+remote ; zdalny ; technika
+to deploy ; zastosować / wdrożyć ; technika
+density ; zagęszczenie / gęstość ; ruch drogowy
+lane ; pas ruchu ; ruch drogowy
+hazard ; niebezpieczeństwo ; ruch drogowy
+congestion ; przeciążenie ruchu / korek ; ruch drogowy
+puncture ; przebita opona ; ruch drogowy
+hard shoulder ; pobocze / pas awaryjny ; ruch drogowy
+to dispatch/despatch ; wysłać / ekspediować ; ruch drogowy
+to enhance ; poprawić / ulepszyć ; ruch drogowy
+casualty ; ofiara ; ruch drogowy
+fatality ; ofiara śmiertelna ; ruch drogowy
+rural areas ; tereny wiejskie ; ruch drogowy
+to account for 50% ; stanowić 50% ; ruch drogowy
+roughly ; z grubsza / mniej więcej ; ogólne
+approximately ; około / w przybliżeniu ; ogólne
+to extract ; uzyskać / wydobyć ; metalurgia
+iron ore ; ruda żelaza ; metalurgia
+blast furnace ; wielki piec ; metalurgia
+to emerge ; wyłaniać się / powstawać ; metalurgia
+brittle ; kruchy / łamliwy ; metalurgia
+tough ; wytrzymały / twardy ; metalurgia
+ductile ; ciągliwy / plastyczny ; metalurgia
+hydrogen ; wodór ; metalurgia
+fishbone diagram ; diagram przyczyn i skutków / diagram Ishikawy ; przemysł
+cause and effect ; przyczyna i skutek ; przemysł
+to indicate ; wskazywać / pokazywać ; przemysł
+scrap metal ; złom ; przemysł
+supervision ; nadzór ; przemysł
+maintenance ; konserwacja / utrzymanie ; przemysł
+faulty ; wadliwy ; przemysł
+to leak ; przeciekać ; przemysł
+inadequate ; niedostateczny / nieodpowiedni ; przemysł
+manpower ; siła robocza ; przemysł
+workshop ; warsztat ; przemysł
+participant ; uczestnik ; przemysł
+to outline ; przedstawić w skrócie ; przemysł
+aid ; pomoc / wsparcie ; przemysł
+to kick off ; rozpocząć ; przemysł
+common ; powszechny / częsty ; przemysł
+issue ; kwestia / sprawa ; przemysł
+to result in sth ; skutkować czymś / powodować coś ; przemysł
+to result from sth ; wynikać z czegoś ; przemysł
+due to sth ; z powodu czegoś ; przemysł
+to give rise to sth ; powodować coś / dać czemuś początek ; przemysł
+major factor ; główny czynnik ; przemysł
+as a result of sth ; w wyniku czegoś ; przemysł
+content ; zawartość ; przemysł
+raw materials ; surowce ; przemysł
+uniform ; jednakowy / jednolity ; przemysł
+variable ; zmienny ; przemysł
+impurities ; domieszki / zanieczyszczenia ; przemysł
+to gather ; gromadzić się / zbierać się ; przemysł
+energy-efficient ; wydajny energetycznie / energooszczędny ; przemysł
+to dissolve ; rozpuścić się / rozpuszczać ; przemysł
+solution ; roztwór ; przemysł
+by-product ; produkt uboczny ; przemysł
+accessibility ; dostępność ; urbanistyka
+adaptive reuse ; nadanie istniejącemu budynkowi nowej funkcji ; urbanistyka
+boundary demarcation ; wytyczanie granic ; urbanistyka
+brownfield redevelopment ; zagospodarowanie terenów poprzemysłowych ; urbanistyka
+building coverage ratio ; wskaźnik powierzchni zabudowy ; urbanistyka
+building density ; gęstość zabudowy ; urbanistyka
+building height limit ; ograniczenie wysokości zabudowy ; urbanistyka
+Building Information Modelling ; modelowanie w technologii BIM ; urbanistyka
+building permit ; pozwolenie na budowę ; urbanistyka
+built environment ; środowisko zbudowane ; urbanistyka
+built-up area ; teren zabudowany ; urbanistyka
+car dependency ; uzależnienie od samochodu ; urbanistyka
+carrying capacity ; pojemność środowiska ; urbanistyka
+climate adaptation ; adaptacja do zmian klimatu ; urbanistyka
+compositional axis ; oś kompozycyjna ; urbanistyka
+conurbation ; konurbacja / zespół sąsiadujących miast, które połączyły się przestrzennie ; urbanistyka
+cultural landscape ; krajobraz kulturowy ; urbanistyka
+demographic decentralization ; decentralizacja demograficzna ; urbanistyka
+density mapping ; tworzenie map gęstości ; urbanistyka
+developed land ; teren zagospodarowany ; urbanistyka
+development intensity ; intensywność zabudowy ; urbanistyka
+development restrictions ; ograniczenia w zagospodarowaniu terenu ; urbanistyka
+digital twin ; cyfrowy bliźniak ; urbanistyka
+district ; dzielnica ; urbanistyka
+ecological corridor ; korytarz ekologiczny ; urbanistyka
+eminent domain ; prawo wywłaszczenia nieruchomości prywatnej na cele publiczne za odszkodowaniem ; urbanistyka
+environmental degradation ; degradacja środowiska ; urbanistyka
+environmental impact assessment (EIA) ; ocena oddziaływania na środowisko (OOŚ) ; urbanistyka
+environmental policy ; polityka środowiskowa ; urbanistyka
+exurb ; strefa mieszkalna położona dalej niż przedmieścia ; urbanistyka
+floodplain ; równina zalewowa ; urbanistyka
+floor area ratio ; wskaźnik intensywności zabudowy ; urbanistyka
+functional area ; obszar funkcjonalny ; urbanistyka
+geodesy ; geodezja ; urbanistyka
+GIS (Geographic Information System) ; system informacji geograficznej (GIS) ; urbanistyka
+green belt ; pas zieleni ; urbanistyka
+green infrastructure ; zielona infrastruktura ; urbanistyka
+green space ; tereny zielone ; urbanistyka
+greenfield site ; teren niezabudowany i dotychczas niezagospodarowany ; urbanistyka
+greenway ; zielona trasa rekreacyjna ; urbanistyka
+housing estate ; osiedle mieszkaniowe ; urbanistyka
+industrial zone ; strefa przemysłowa ; urbanistyka
+infill development ; zagospodarowywanie pustych działek wewnątrz istniejącej zabudowy ; urbanistyka
+infrastructure capacity ; przepustowość infrastruktury ; urbanistyka
+infrastructure density ; gęstość infrastruktury ; urbanistyka
+infrastructure grid ; sieć infrastruktury ; urbanistyka
+land banking ; gromadzenie gruntów w celu przyszłego zagospodarowania ; urbanistyka
+land conversion ; zmiana przeznaczenia gruntu ; urbanistyka
+land development plan ; plan rozwoju terenu ; urbanistyka
+land easement ; służebność gruntowa ; urbanistyka
+land fragmentation ; fragmentacja gruntów ; urbanistyka
+land ownership ; własność gruntu ; urbanistyka
+land parcel ; działka ewidencyjna ; urbanistyka
+land registry ; rejestr gruntów ; urbanistyka
+land suitability ; przydatność terenu ; urbanistyka
+land survey ; geodezyjny pomiar gruntów ; urbanistyka
+land tenure ; tytuł prawny do nieruchomości ; urbanistyka
+land use management ; zarządzanie użytkowaniem terenu ; urbanistyka
+landscape fragmentation ; fragmentacja krajobrazu ; urbanistyka
+land-use conversion ; zmiana sposobu użytkowania gruntów ; urbanistyka
+land-use planning ; planowanie przestrzenne ; urbanistyka
+land-use structure ; struktura użytkowania terenu ; urbanistyka
+Local Spatial Development Plan ; miejscowy plan zagospodarowania przestrzennego (MPZP) ; urbanistyka
+master plan ; plan ogólny ; urbanistyka
+mixed-use development ; zabudowa wielofunkcyjna ; urbanistyka
+motorway (BrE) / highway (AmE) ; autostrada ; urbanistyka
+nature reserve ; rezerwat przyrody ; urbanistyka
+neighbourhood ; sąsiedztwo ; urbanistyka
+parcellation ; parcelacja (podział terenu na mniejsze działki) ; urbanistyka
+parking requirements ; wymogi parkingowe ; urbanistyka
+pedestrian zone ; strefa piesza ; urbanistyka
+peri-urbanization ; proces urbanizacji stref podmiejskich ; urbanistyka
+placemaking ; kreowanie przestrzeni publicznej ; urbanistyka
+plot of land ; działka ; urbanistyka
+property development ; działalność deweloperska ; urbanistyka
+property rights ; prawa własności do nieruchomości ; urbanistyka
+public consultation ; konsultacje społeczne ; urbanistyka
+public investment ; inwestycja publiczna ; urbanistyka
+public realm ; przestrzeń publiczna ; urbanistyka
+public space ; przestrzeń publiczna ; urbanistyka
+real estate market ; rynek nieruchomości ; urbanistyka
+residential area ; teren mieszkaniowy ; urbanistyka
+revitalization ; kompleksowa odnowa społeczna i budowlana zdegradowanych obszarów miasta ; urbanistyka
+right of way ; prawo przejścia lub przejazdu / pas drogowy ; urbanistyka
+rural area ; obszar wiejski ; urbanistyka
+semi-public space ; przestrzeń półpubliczna ; urbanistyka
+setback line ; linia zabudowy ; urbanistyka
+site analysis ; analiza terenu lub działki ; urbanistyka
+spatial analysis ; analiza przestrzenna ; urbanistyka
+spatial cohesion ; spójność przestrzenna ; urbanistyka
+spatial data ; dane przestrzenne ; urbanistyka
+spatial degradation ; degradacja przestrzeni ; urbanistyka
+spatial development ; rozwój przestrzenny ; urbanistyka
+spatial distribution ; rozmieszczenie przestrzenne ; urbanistyka
+spatial inequalities ; nierówności przestrzenne ; urbanistyka
+spatial justice ; sprawiedliwość przestrzenna ; urbanistyka
+spatial landmark ; dominanta przestrzenna ; urbanistyka
+spatial management ; zagospodarowanie przestrzenne ; urbanistyka
+spatial order ; ład przestrzenny ; urbanistyka
+spatial planning policy ; polityka planowania przestrzennego ; urbanistyka
+spatial policy ; polityka przestrzenna ; urbanistyka
+street frontage ; pierzeja uliczna ; urbanistyka
+suburbanization ; suburbanizacja ; urbanistyka
+sustainable development ; zrównoważony rozwój ; urbanistyka
+three-dimensional ; trójwymiarowy ; urbanistyka
+Transit-Oriented Development (TOD) ; projektowanie gęstej zabudowy wokół węzłów transportu publicznego ; urbanistyka
+urban area ; obszar miejski ; urbanistyka
+urban block ; kwartał urbanistyczny ; urbanistyka
+urban carrying capacity ; chłonność urbanistyczna ; urbanistyka
+urban design ; projektowanie urbanistyczne ; urbanistyka
+urban fabric ; tkanka miejska ; urbanistyka
+urban heat island ; miejska wyspa ciepła ; urbanistyka
+urban infill ; uzupełnianie zabudowy miejskiej ; urbanistyka
+urban infrastructure ; infrastruktura miejska ; urbanistyka
+urban layout ; układ urbanistyczny ; urbanistyka
+urban morphology ; morfologia miasta ; urbanistyka
+urban permeability ; przepuszczalność przestrzeni ; urbanistyka
+urban planner ; urbanista ; urbanistyka
+urban regeneration ; rewitalizacja obszarów miejskich ; urbanistyka
+urban renewal ; odnowa obszarów miejskich ; urbanistyka
+urban resilience ; odporność miasta na kryzysy i zagrożenia ; urbanistyka
+urban revitalization ; rewitalizacja / odnowa miejska ; urbanistyka
+urban sprawl ; rozlewanie się zabudowy miejskiej ; urbanistyka
+urbanization ; urbanizacja ; urbanistyka
+urbanized landscape ; krajobraz zurbanizowany ; urbanistyka
+utility network ; sieć uzbrojenia terenu ; urbanistyka
+walkability ; łatwość poruszania się pieszo po danej przestrzeni ; urbanistyka
+zoning ; podział na strefy przestrzenne (przeznaczenie terenu w planie) ; urbanistyka
+zoning variance ; odstępstwo od zapisów miejscowego planu zagospodarowania przestrzennego ; urbanistyka
